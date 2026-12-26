@@ -1,0 +1,128 @@
+# =============================================================================
+# SCAN2ATTEND — Root .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Security & Credentials (CRITICAL - NEVER COMMIT)
+# -----------------------------------------------------------------------------
+# Android release keystore & signing configuration
+**/key.properties
+*.key.properties
+**/*.keystore
+**/*.jks
+**/*.p12
+**/*.pfx
+**/*.cer
+**/*.crt
+**/*.pem
+
+# Environment variables & secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/*.example
+
+# Local machine properties
+**/local.properties
+
+# Local application secrets & environment overrides
+**/application-local.properties
+**/application-secret.properties
+
+# -----------------------------------------------------------------------------
+# Flutter & Dart
+# -----------------------------------------------------------------------------
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/coverage/
+**/doc/api/
+
+# Symbolication & Obfuscation
+**/app.*.symbols
+**/app.*.map.json
+
+# Flutter Android specific outputs
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# -----------------------------------------------------------------------------
+# Spring Boot & Java (Maven)
+# -----------------------------------------------------------------------------
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+**/*.nar
+**/*.ear
+**/*.zip
+**/*.tar.gz
+**/*.rar
+
+# Maven wrapper binary (preserves scripts and wrapper properties)
+.mvn/wrapper/maven-wrapper.jar
+scan2attend-backend/.mvn/wrapper/maven-wrapper.jar
+
+# -----------------------------------------------------------------------------
+# Gradle
+# -----------------------------------------------------------------------------
+**/.gradle/
+**/captures/
+**/.cxx/
+**/reports/
+
+# -----------------------------------------------------------------------------
+# IDE & Editor Configurations
+# -----------------------------------------------------------------------------
+# IntelliJ IDEA
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+*.iws
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+**/.vscode/
+!.vscode/extensions.json
+
+# Eclipse / STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+**/nbproject/private/
+**/nbbuild/
+**/nbdist/
+**/.nb-gradle/
+
+# -----------------------------------------------------------------------------
+# Operating System & Temporary Files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary Files
+*.log
+**/*.log
+*.tmp
+*.bak
+*.swp
+*~

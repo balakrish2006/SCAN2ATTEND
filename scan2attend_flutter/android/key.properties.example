@@ -1,0 +1,14 @@
+# =============================================================================
+# SCAN2ATTEND — Android Release Keystore Configuration Template
+# =============================================================================
+# Instructions:
+# 1. Copy this file to 'key.properties' in this directory:
+#    cp key.properties.example key.properties
+# 2. Replace the placeholder values with your release keystore credentials.
+# 3. Ensure 'key.properties' remains listed in .gitignore (never commit it).
+# =============================================================================
+
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=YOUR_KEY_ALIAS
+storeFile=/path/to/your/upload-keystore.jks

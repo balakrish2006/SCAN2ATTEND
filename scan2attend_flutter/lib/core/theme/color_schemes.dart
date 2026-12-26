@@ -1,0 +1,48 @@
+import 'package:flutter/material.dart';
+import 'tokens/app_colors.dart';
+
+const lightColorScheme = ColorScheme(
+  brightness: Brightness.light,
+  primary: AppColors.primary,
+  onPrimary: AppColors.surfaceLight,
+  primaryContainer: AppColors.activeBgLight,
+  onPrimaryContainer: AppColors.activeTextLight,
+  secondary: AppColors.secondary,
+  onSecondary: AppColors.surfaceLight,
+  secondaryContainer: AppColors.approvedBgLight,
+  onSecondaryContainer: AppColors.approvedTextLight,
+  tertiary: AppColors.tertiary,
+  onTertiary: AppColors.surfaceLight,
+  error: AppColors.absentTextLight,
+  onError: AppColors.surfaceLight,
+  surface: AppColors.bgLight,
+  onSurface: AppColors.textPrimaryLight,
+  surfaceContainer: AppColors.surfaceLight,
+  surfaceContainerHighest: AppColors.surfaceLightHighest,
+  onSurfaceVariant: AppColors.textSecondaryLight,
+  outline: AppColors.outlineLight,
+  outlineVariant: AppColors.outlineVariantLight,
+);
+
+const darkColorScheme = ColorScheme(
+  brightness: Brightness.dark,
+  primary: AppColors.primaryDark,
+  onPrimary: Color(0xFF1A237E),
+  primaryContainer: Color(0xFF283593),
+  onPrimaryContainer: AppColors.activeBgLight,
+  secondary: AppColors.secondaryDark,
+  onSecondary: Color(0xFF004D40),
+  secondaryContainer: Color(0xFF00695C),
+  onSecondaryContainer: AppColors.approvedBgLight,
+  tertiary: AppColors.tertiaryDark,
+  onTertiary: Color(0xFF311B92),
+  error: AppColors.absentTextDark,
+  onError: Color(0xFF690000),
+  surface: AppColors.bgDark,
+  onSurface: AppColors.textPrimaryDark,
+  surfaceContainer: AppColors.surfaceDark,
+  surfaceContainerHighest: AppColors.surfaceDarkHighest,
+  onSurfaceVariant: AppColors.textSecondaryDark,
+  outline: AppColors.outlineDark,
+  outlineVariant: AppColors.outlineVariantDark,
+);
